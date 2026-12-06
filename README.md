@@ -8,6 +8,7 @@ Space	Fire
 Esc	Pause — opens the in-game menu (difficulty, high scores)
 S	Settings / difficulty / high scores
 Enter	Start / restart
+<img width="2052" height="1160" alt="novastrike" src="https://github.com/user-attachments/assets/c668565e-c316-47e0-a09b-9790cc3c6a99" />
 
 
 Survive 24 waves — each wave is named after a real space navy rank, from CADET to SUPREME MARSHAL.
@@ -18,6 +19,7 @@ Enemies drop power-up pickups that magnetically fly to your ship:
 🟢 SHIELD — absorbs one hit
 🟣 SPEED UP — faster movement
 
+<img width="2097" height="1242" alt="novasrtikeplaay" src="https://github.com/user-attachments/assets/b461df68-4752-4a95-8fe2-74e1c4c36c17" />
 
 ⚙️ Difficulty
 Choose in the settings menu or the pause menu (saved in your browser). Changing difficulty mid-run applies from the next wave:
