@@ -34,6 +34,14 @@ Top scores are stored locally in your browser (localStorage) — no account, no 
 Enter a call sign of up to 8 letters when you make the top 10.
 Top 5 shown on the title screen, full top 10 in settings.
 
+Mobile 📱 — touch controls are built in:
+
+Touch	Action
+Drag anywhere	Move the ship
+(automatic)	Firing is automatic while you drag
+Tap ⏸ button	Pause — opens difficulty + high scores
+Tap anywhere	Start
+
 
 🛠️ Tech
 Three.js r160 (loaded from CDN — the only dependency)
